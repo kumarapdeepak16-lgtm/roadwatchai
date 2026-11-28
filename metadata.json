@@ -1,0 +1,6 @@
+{
+  "name": "Road Complaint & AI Inspection System",
+  "description": "Smart road complaint portal with QR scanning, contractor lookup, 75:25 Kaggle-trained CNN road damage classification (potholes, waterlogging, garbage), and AI Audit system.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
